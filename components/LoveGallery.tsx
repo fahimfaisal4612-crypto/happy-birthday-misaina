@@ -14,16 +14,16 @@ const handwriting = Caveat({
 
 
 const cards = [
-  { src: "/ref/girl2.jpg", isVideo: false, caption: "Cutie 🥹" },
-  { src: "/ref/girl3.jpg", isVideo: false, caption: "Baddie 😎" },
-  { src: "/ref/girl4.jpg", isVideo: false, caption: "Pretty ✨" },
-  { src: "/ref/girl5.jpg", isVideo: false, caption: "My Love 🤍" },
-  { src: "/ref/girl6.jpg", isVideo: false, caption: "Sunshine ☀️" },
-  { src: "/ref/girl7.jpg", isVideo: false, caption: "Angel 🪽" },
-  { src: "/ref/girl8.jpg", isVideo: false, caption: "Beautiful 🌸" },
-  { src: "/ref/girl9.jpg", isVideo: false, caption: "Dream Girl 💫" },
-  { src: "/ref/girl10.jpg", isVideo: false, caption: "Queen 👑" },
-  { src: "/ref/girl11.jpg", isVideo: false, caption: "Always You 🫶" },
+  { src: "/ref/girl2.jpg", isVideo: false, caption: "💓Always You🫶🏻🤗" },
+  { src: "/ref/girl3.jpg", isVideo: false, caption: "♾️My Forever Queen👑❤️" },
+  { src: "/ref/girl4.jpg", isVideo: false, caption: "😇Secret Garden🌸💐" },
+  { src: "/ref/girl5.jpg", isVideo: false, caption: "🤌🏻My Everyday Crush🥰 🤍" },
+  { src: "/ref/girl6.jpg", isVideo: false, caption: "💫Charming Sunshine☀️🌻" },
+  { src: "/ref/girl7.jpg", isVideo: false, caption: "😍Angel Face😇🪽" },
+  { src: "/ref/girl8.jpg", isVideo: false, caption: "💖Beautiful B'day Princess🌸" },
+  { src: "/ref/girl9.jpg", isVideo: false, caption: "🌟Gorgeous babe🫠🍂" },
+  { src: "/ref/girl10.jpg", isVideo: false, caption: "🥰Pretty Soul✨🦋" },
+  { src: "/ref/girl11.jpg", isVideo: false, caption: "👰🏻Wifey🥹😘" },
 ];
 
 const positions = [
